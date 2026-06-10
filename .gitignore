@@ -1,0 +1,6 @@
+.env
+*.pdf
+*.txt
+*.csv
+chroma_db/
+*.sqlite3
