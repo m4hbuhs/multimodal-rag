@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimodal-rag"
+version = "0.2.0"
+description = "Multimodal RAG pipeline for PDFs (text, tables, and images) powered by Google Gemini, LangChain, ChromaDB, and Unstructured."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "chromadb>=1.0.0",
+    "langchain>=1.0.0",
+    "langchain-chroma>=1.0.0",
+    "langchain-classic>=1.0.0",
+    "langchain-core>=1.0.0",
+    "langchain-google-genai>=4.0.0",
+    "pillow>=10.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "pymupdf>=1.24.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.57.0",
+    "unstructured[pdf]>=0.20.0",
+]
+
+[project.scripts]
+multimodal-rag = "multimodal_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
